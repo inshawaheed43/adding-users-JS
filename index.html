@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body class="bg-black text-white">
+    
+
+  <form action="">
+      <div class="flex items-center justify-center">
+        <div
+          class="w-[30vw] h-[70vh] border flex justify-center flex-col rounded-2xl p-10 m-14"
+        >
+          <p class="text-white/75 text-xl">Name</p>
+          <input
+
+          type="text"
+            name=""
+            class="bg-white/15 border p-5 rounded-md mt-1 h-[5vh]"
+            id="name"
+          />
+          <p class="text-white/75 mt-4 text-xl">Role</p>
+          <input
+            type="text"
+            name=""
+            class="bg-white/15 border p-5 rounded-md mt-1 h-[5vh]"
+            id="role"
+          />
+          <p class="text-white/75 mt-4 text-xl">Bio</p>
+          <textarea
+            name=""
+            class="bg-white/15 border p-5 rounded-md mt-1 h-[15vh]"
+            id="bio"
+          ></textarea>
+<p class="text-white/75 mt-4 text-xl">Profile Pic</p>
+          <input
+            type="url"
+            name=""
+            class="bg-white/15 border p-5 rounded-md mt-1 h-[5vh]"
+            id="photo"
+          />
+
+          <button class="mt-6 w-auto h-[5vh] rounded-md font-bold text-xl border hover:bg-white/15 duration-300 hover:text-2xl">Submit</button>
+        </div>
+      </div>
+    </form>
+    <div class="users grid grid-cols-1 md:grid-cols-3 gap-10 px-6 max-w-6xl mx-auto"></div>
+
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>
